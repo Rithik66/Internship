@@ -1,0 +1,103 @@
+  /* .hero-courses {
+      background: linear-gradient(to right, #6610f2, #6f42c1);
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+    }
+    .section-title {
+      margin-top: 40px;
+      margin-bottom: 20px;
+    }
+    footer {
+      background-color: #f8f9fa;
+      padding: 20px 0;
+      text-align: center;
+      margin-top: 40px;
+    } */
+
+
+    /* Hero Section */
+.hero-courses {
+  position: relative;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-courses::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* dark overlay */
+  z-index: 1;
+}
+
+.hero-courses .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Section Title */
+h2 {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Card Styles */
+.card {
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Checkbox Styling */
+.form-check-input {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+.form-check-label {
+  margin-left: 8px;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Button */
+.btn-primary {
+  padding: 10px 25px;
+  font-size: 16px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #004080;
+}
+
+/* Footer */
+footer {
+  background: #f8f9fa;
+  margin-top: 40px;
+  padding: 20px;
+  color: #555;
+  font-size: 14px;
+}
+.department-card {
+  border: none;
+  background: #f8f9fa;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.department-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  background: #e3f2fd;
+}

@@ -1,0 +1,22 @@
+  /* Additional CSS */
+        .hero {
+            background: linear-gradient(to right, #0d6efd, #6610f2);
+            color: black;
+            padding: 100px 0;
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .section-title {
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+        footer {
+            background-color: #f8f9fa;
+            padding: 20px 0;
+            text-align: center;
+        }
+        span
+        {
+           
+            color: black;
+        }
